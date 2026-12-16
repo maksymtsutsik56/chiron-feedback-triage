@@ -136,6 +136,7 @@ output_schema.json        the JSON format the model must return
 cases/index.json          the 25 test cases: ID, assignment file, feedback file
 cases/<course>/           assignments (*.md) and teacher feedback (*.feedback.txt)
 results/                  outputs (see Output)
+ai-logs/                  AI conversation logs from development
 requirements.txt          Python dependency (anthropic)
 .env.example              settings template; copy to .env
 ```
@@ -143,4 +144,4 @@ requirements.txt          Python dependency (anthropic)
 ## Submission
 
 - Video (up to 2 minutes): _add the Google Drive link here_
-- AI conversation logs from development: _add the folder or files here_
+- AI conversation logs from development: [`ai-logs/`](ai-logs/) (the Claude Code session transcript and links to the shared Claude conversations)
