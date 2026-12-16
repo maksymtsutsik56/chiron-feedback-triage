@@ -1,0 +1,11 @@
+# Secrets: the real settings file with the API key
+.env
+.env.*
+!.env.example
+
+.venv/
+__pycache__/
+results/
+
+# Local run logs
+*.log

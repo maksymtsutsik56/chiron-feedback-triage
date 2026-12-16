@@ -1,0 +1,117 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "evidence",
+    "rationale",
+    "decision",
+    "recipient",
+    "message",
+    "secondary",
+    "keep_for_later"
+  ],
+  "properties": {
+    "id": {
+      "type": "string"
+    },
+    "evidence": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "teacher_quotes",
+        "assignment_details",
+        "general_notes_used"
+      ],
+      "properties": {
+        "teacher_quotes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "assignment_details": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "general_notes_used": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "rationale": {
+      "type": "string"
+    },
+    "decision": {
+      "type": "string",
+      "enum": [
+        "revise",
+        "reject_change",
+        "clarify",
+        "explain",
+        "other",
+        "approved",
+        "teacher_declined"
+      ]
+    },
+    "recipient": {
+      "type": "string",
+      "enum": [
+        "chiron",
+        "teacher",
+        "none"
+      ]
+    },
+    "message": {
+      "type": "string"
+    },
+    "secondary": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "decision",
+          "recipient",
+          "message"
+        ],
+        "properties": {
+          "decision": {
+            "type": "string",
+            "enum": [
+              "revise",
+              "reject_change",
+              "clarify",
+              "explain",
+              "other",
+              "approved",
+              "teacher_declined"
+            ]
+          },
+          "recipient": {
+            "type": "string",
+            "enum": [
+              "chiron",
+              "teacher",
+              "none"
+            ]
+          },
+          "message": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "keep_for_later": {
+      "type": "boolean"
+    }
+  }
+}
