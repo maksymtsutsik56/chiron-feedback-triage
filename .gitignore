@@ -5,7 +5,6 @@
 
 .venv/
 __pycache__/
-results/
 
 # Local run logs
 *.log

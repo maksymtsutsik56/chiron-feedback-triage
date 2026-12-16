@@ -1,0 +1,18 @@
+{
+  "id": "ChironTest3-A23",
+  "evidence": {
+    "teacher_quotes": [
+      "Не беремо. До теми мобільності повернуся з іншим набором студентів."
+    ],
+    "assignment_details": [
+      "ChironTest3-A23 · Social mobility by cohort: an estimator and calculator"
+    ],
+    "general_notes_used": []
+  },
+  "rationale": "The teacher states they will not use this assignment, so it is declined. They also say they will return to the mobility topic with a different group of students, which is a request to keep it for a future run.",
+  "decision": "teacher_declined",
+  "recipient": "none",
+  "message": "Завдання ChironTest3-A23 відхилено, доопрацювання не потрібне. Позначено, що ви плануєте повернутися до теми мобільності з іншим набором студентів, тому завдання збережено на майбутнє.",
+  "secondary": null,
+  "keep_for_later": true
+}

@@ -1,0 +1,19 @@
+{
+  "id": "ChironTest3-A26",
+  "evidence": {
+    "teacher_quotes": [
+      "Беру A26 як є.",
+      "Це той приклад, на якому хочу показати групі, що дві часові ділянки одного ряду можуть розповідати різні історії."
+    ],
+    "assignment_details": [
+      "Assignment A26: the stall tester built on Eurostat series, with a pre-registered stall rule and held-out country check."
+    ],
+    "general_notes_used": []
+  },
+  "rationale": "The teacher accepts the assignment as is and asks for no change. The remark about showing the group that two time windows of one series can tell different stories is the teacher's plan for using it in class, not a change request, so it is recorded as information only.",
+  "decision": "approved",
+  "recipient": "none",
+  "message": "Завдання A26 затверджено без змін, доопрацювання не потрібне. Примітка до відома: викладач планує використати його як приклад для групи, щоб показати, що два часові відрізки одного ряду можуть розповідати різні історії.",
+  "secondary": null,
+  "keep_for_later": false
+}

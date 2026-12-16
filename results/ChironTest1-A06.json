@@ -1,0 +1,18 @@
+{
+  "id": "ChironTest1-A06",
+  "evidence": {
+    "teacher_quotes": [
+      "A06 — approve. Місце на захисті під цей проєкт залишила."
+    ],
+    "assignment_details": [
+      "Defence on 2026-12-10 is a hard gate, with a live change on a subject named by the teacher."
+    ],
+    "general_notes_used": []
+  },
+  "rationale": "The teacher approves the assignment without requesting any change. She also mentions that she has reserved a defence slot for this project. This is practical information to record, not a task.",
+  "decision": "approved",
+  "recipient": "none",
+  "message": "Завдання ChironTest1-A06 затверджено, доопрацювання не потрібне. Зафіксовано: місце на захисті під цей проєкт уже залишено.",
+  "secondary": null,
+  "keep_for_later": false
+}

@@ -1,0 +1,18 @@
+{
+  "id": "ChironTest2-A08",
+  "evidence": {
+    "teacher_quotes": [
+      "A08 — decline"
+    ],
+    "assignment_details": [
+      "ChironTest2-A08 · Crop allocation back-caster with KKT certificates"
+    ],
+    "general_notes_used": []
+  },
+  "rationale": "The teacher states they decline this assignment. This is a clear refusal with no change request. Per the rules, the case is closed without arguing or offering alternatives. The teacher did not ask to keep it for a later run, so keep_for_later is false.",
+  "decision": "teacher_declined",
+  "recipient": "none",
+  "message": "Assignment ChironTest2-A08 (Crop allocation back-caster with KKT certificates) is declined by the teacher. The case is closed and no revision is needed.",
+  "secondary": null,
+  "keep_for_later": false
+}

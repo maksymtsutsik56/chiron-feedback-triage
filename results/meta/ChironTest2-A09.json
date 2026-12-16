@@ -1,0 +1,45 @@
+{
+  "case": {
+    "id": "ChironTest2-A09",
+    "assignment": "cases/ChironTest2/A09.md",
+    "feedback": "cases/ChironTest2/A09.feedback.txt"
+  },
+  "model": "claude-sonnet-5-5",
+  "served_by": "claude-sonnet-5-5",
+  "effort": "high",
+  "prompt_version": "5506c28f7fd2",
+  "attempts": 1,
+  "valid": true,
+  "validation_errors": [],
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 5456,
+    "inference_geo": "global",
+    "input_tokens": 5024,
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 5456,
+        "input_tokens": 5024,
+        "model": null,
+        "output_tokens": 2806,
+        "type": "message"
+      }
+    ],
+    "output_tokens": 2806,
+    "output_tokens_details": {
+      "thinking_tokens": 1524
+    },
+    "service_tier": "standard",
+    "speed": "standard"
+  },
+  "processed_at": "2026-12-16T21:38:39.487296+00:00"
+}
